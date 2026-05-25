@@ -106,4 +106,4 @@ Le dashboard interactif permet de :
 
 ---
 
-*Projet réalisé dans le cadre du MSc2 Manager Data Marketing — INSEEC Lyon, 2026.*
+*Projet réalisé dans le cadre du MSc2 Manager Data Marketing - Hamza Agoumi - INSEEC Lyon, 2026.*
